@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:chest",
+  "pools": [{"rolls": 1, "entries": [
+    {"type":"minecraft:item","name":"minecraft:diamond_pickaxe","weight":3,"functions":[{"function":"minecraft:enchant_with_levels","levels":28,"treasure":false}]},
+    {"type":"minecraft:item","name":"minecraft:diamond_chestplate","weight":2,"functions":[{"function":"minecraft:enchant_with_levels","levels":28,"treasure":false}]},
+    {"type":"minecraft:item","name":"minecraft:diamond_sword","weight":3,"functions":[{"function":"minecraft:enchant_with_levels","levels":28,"treasure":false}]},
+    {"type":"minecraft:item","name":"minecraft:book","weight":4,"functions":[{"function":"minecraft:enchant_with_levels","levels":35,"treasure":true}]},
+    {"type":"minecraft:item","name":"minecraft:golden_apple","weight":5,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":4}}]},
+    {"type":"minecraft:item","name":"minecraft:diamond","weight":4,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":3,"max":6}}]},
+    {"type":"minecraft:item","name":"minecraft:shulker_shell","weight":2,"functions":[{"function":"minecraft:set_count","count":2}]}
+  ]}]
+}

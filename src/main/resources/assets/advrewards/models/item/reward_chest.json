@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "advrewards:item/reward_chest_common" },
+  "overrides": [
+    { "predicate": { "advrewards:tier": 1.0 }, "model": "advrewards:item/reward_chest_uncommon" },
+    { "predicate": { "advrewards:tier": 2.0 }, "model": "advrewards:item/reward_chest_rare" },
+    { "predicate": { "advrewards:tier": 3.0 }, "model": "advrewards:item/reward_chest_epic" },
+    { "predicate": { "advrewards:tier": 4.0 }, "model": "advrewards:item/reward_chest_legendary" }
+  ]
+}

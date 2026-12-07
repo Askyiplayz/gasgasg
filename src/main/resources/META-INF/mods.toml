@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="advrewards"
+version="${file.jarVersion}"
+displayName="Advancement Rewards"
+authors="skycompany"
+logoFile="logo.png"
+description='''Persistent, server-authoritative advancement reward chests.'''
+[[dependencies.advrewards]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.advrewards]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
